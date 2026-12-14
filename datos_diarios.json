@@ -990,12 +990,12 @@
   },
   {
     "fecha": "2026-12-14",
-    "temp_media": 23.8,
+    "temp_media": 23.9,
     "temp_max": 27.4,
     "hora_max": "10:30",
     "temp_min": 21.9,
     "hora_min": "06:30",
-    "hum_media": 83.9,
+    "hum_media": 83.8,
     "hum_max": 90.2,
     "hum_min": 71.7,
     "presion_med": 1016.6,
@@ -1008,7 +1008,7 @@
     "hora_rafaga": "00:30",
     "dir_dom": "SSW",
     "grados_calor": 0.0,
-    "grados_frio": 3.1,
-    "registros": 54
+    "grados_frio": 3.2,
+    "registros": 55
   }
 ]

@@ -1,0 +1,16 @@
+{
+  "folder": "el_trebol",
+  "station_id": 195217,
+  "station_uuid": "e1c3e719-458c-422b-90ba-c6735f19a103",
+  "name": "El Trébol",
+  "short_name": "GL11 El Trebol",
+  "city": "El Yeso",
+  "province": "Salta",
+  "location_label": "El Yeso, Anta, Salta",
+  "latitude": -24.977226,
+  "longitude": -64.37375,
+  "elevation_m": 549,
+  "model": "Davis Vantage Pro2 (WeatherLink Live)",
+  "gateway_type": "WeatherLink Live",
+  "weatherlink_url": "https://www.weatherlink.com/browse/e1c3e719-458c-422b-90ba-c6735f19a103"
+}

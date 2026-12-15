@@ -1013,12 +1013,12 @@
   },
   {
     "fecha": "2026-12-15",
-    "temp_media": 21.7,
-    "temp_max": 26.0,
-    "hora_max": "11:30",
+    "temp_media": 21.8,
+    "temp_max": 26.4,
+    "hora_max": "11:45",
     "temp_min": 20.6,
     "hora_min": "04:45",
-    "hum_media": 85.4,
+    "hum_media": 85.0,
     "hum_max": 92.0,
     "hum_min": 61.7,
     "presion_med": 1024.9,
@@ -1026,12 +1026,12 @@
     "lluvia_max_intensidad": 0.2,
     "rad_solar_max": 1020,
     "et_mm": 0.79,
-    "viento_med": 8.2,
-    "rafaga_max": 20.9,
-    "hora_rafaga": "09:00",
+    "viento_med": 8.1,
+    "rafaga_max": 22.5,
+    "hora_rafaga": "11:45",
     "dir_dom": "SW",
     "grados_calor": 0.0,
-    "grados_frio": 1.7,
-    "registros": 48
+    "grados_frio": 1.8,
+    "registros": 49
   }
 ]

@@ -998,17 +998,17 @@
     "hum_media": 86.1,
     "hum_max": 93.4,
     "hum_min": 71.7,
-    "presion_med": 1018.2,
+    "presion_med": 1018.3,
     "lluvia_mm": 3.6,
     "lluvia_max_intensidad": 17.8,
     "rad_solar_max": 701,
     "et_mm": 1.98,
-    "viento_med": 10.6,
+    "viento_med": 10.7,
     "rafaga_max": 41.8,
     "hora_rafaga": "00:30",
     "dir_dom": "SSW",
     "grados_calor": 0.0,
-    "grados_frio": 4.8,
-    "registros": 93
+    "grados_frio": 4.9,
+    "registros": 94
   }
 ]

@@ -34,7 +34,7 @@
   "low_outside_temp": 18.7,
   "low_outside_temp_time": "03:00",
   "hi_outside_temp": 21.2,
-  "hi_outside_temp_time": "00:15",
+  "hi_outside_temp_time": "00:00",
   "low_monthly_outside_temp": 15.3,
   "hi_monthly_outside_temp": 37.7,
   "low_yearly_outside_temp": 15.3,
@@ -56,5 +56,5 @@
   "hi_wind_speed": 9.7,
   "hi_monthly_wind_speed": 48.3,
   "hi_yearly_wind_speed": 61.2,
-  "generated_at": "2026-12-16 03:01:44"
+  "generated_at": "2026-12-16 03:04:53"
 }

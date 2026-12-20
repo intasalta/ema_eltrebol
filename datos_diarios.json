@@ -15043,12 +15043,12 @@
   },
   {
     "fecha": "2026-12-20",
-    "temp_media": 26.3,
+    "temp_media": 26.4,
     "temp_max": 33.7,
     "hora_max": "15:00",
     "temp_min": 23.1,
     "hora_min": "02:45",
-    "hum_media": 76.5,
+    "hum_media": 76.2,
     "hum_max": 85.8,
     "hum_min": 54.6,
     "presion_med": 1020.5,
@@ -15061,7 +15061,7 @@
     "hora_rafaga": "12:30",
     "dir_dom": "NNW",
     "grados_calor": 0.0,
-    "grados_frio": 5.2,
-    "registros": 62
+    "grados_frio": 5.4,
+    "registros": 63
   }
 ]

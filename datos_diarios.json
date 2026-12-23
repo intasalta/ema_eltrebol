@@ -15120,17 +15120,17 @@
     "hum_media": 52.6,
     "hum_max": 62,
     "hum_min": 40.8,
-    "presion_med": 1011.2,
+    "presion_med": 1011.1,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 577,
     "et_mm": 1.88,
-    "viento_med": 16.6,
+    "viento_med": 16.7,
     "rafaga_max": 37.0,
     "hora_rafaga": "08:15",
     "dir_dom": "NE",
     "grados_calor": 0.0,
-    "grados_frio": 5.8,
-    "registros": 41
+    "grados_frio": 6.0,
+    "registros": 42
   }
 ]

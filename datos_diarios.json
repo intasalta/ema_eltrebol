@@ -15123,14 +15123,14 @@
     "presion_med": 1011.2,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 512,
+    "rad_solar_max": 575,
     "et_mm": 1.4,
-    "viento_med": 16.5,
+    "viento_med": 16.6,
     "rafaga_max": 37.0,
     "hora_rafaga": "08:15",
     "dir_dom": "NE",
     "grados_calor": 0.0,
-    "grados_frio": 5.5,
-    "registros": 39
+    "grados_frio": 5.7,
+    "registros": 40
   }
 ]

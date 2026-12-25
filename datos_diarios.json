@@ -15163,10 +15163,10 @@
     "hora_max": "17:00",
     "temp_min": 26.7,
     "hora_min": "07:00",
-    "hum_media": 56.9,
+    "hum_media": 56.7,
     "hum_max": 82.8,
     "hum_min": 31.2,
-    "presion_med": 1010.9,
+    "presion_med": 1010.8,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 930,
@@ -15176,7 +15176,7 @@
     "hora_rafaga": "15:15",
     "dir_dom": "NE",
     "grados_calor": 0.0,
-    "grados_frio": 14.2,
-    "registros": 83
+    "grados_frio": 14.4,
+    "registros": 84
   }
 ]

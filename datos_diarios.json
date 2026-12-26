@@ -15189,17 +15189,17 @@
     "hum_media": 66.7,
     "hum_max": 92.9,
     "hum_min": 39.9,
-    "presion_med": 1017.8,
+    "presion_med": 1017.9,
     "lluvia_mm": 26.0,
     "lluvia_max_intensidad": 25.8,
     "rad_solar_max": 415,
     "et_mm": 2.36,
-    "viento_med": 19.0,
+    "viento_med": 18.9,
     "rafaga_max": 69.2,
     "hora_rafaga": "09:30",
     "dir_dom": "SW",
     "grados_calor": 0.0,
-    "grados_frio": 7.2,
-    "registros": 80
+    "grados_frio": 7.3,
+    "registros": 81
   }
 ]

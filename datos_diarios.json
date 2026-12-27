@@ -15217,12 +15217,12 @@
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 1201,
     "et_mm": 4.09,
-    "viento_med": 5.3,
+    "viento_med": 5.2,
     "rafaga_max": 22.5,
     "hora_rafaga": "11:15",
     "dir_dom": "SW",
     "grados_calor": 0.0,
     "grados_frio": 4.7,
-    "registros": 84
+    "registros": 85
   }
 ]

@@ -15205,24 +15205,24 @@
   {
     "fecha": "2026-12-27",
     "temp_media": 19.9,
-    "temp_max": 21.6,
-    "hora_max": "08:45",
+    "temp_max": 21.9,
+    "hora_max": "09:00",
     "temp_min": 19.0,
     "hora_min": "04:15",
-    "hum_media": 79.6,
+    "hum_media": 79.5,
     "hum_max": 83.5,
-    "hum_min": 74.8,
-    "presion_med": 1027.9,
+    "hum_min": 71.6,
+    "presion_med": 1028.0,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 123,
-    "et_mm": 0.05,
+    "rad_solar_max": 155,
+    "et_mm": 0.15,
     "viento_med": 6.3,
     "rafaga_max": 14.5,
     "hora_rafaga": "00:15",
     "dir_dom": "WSW",
     "grados_calor": 0.0,
-    "grados_frio": 0.6,
-    "registros": 37
+    "grados_frio": 0.7,
+    "registros": 38
   }
 ]

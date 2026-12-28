@@ -15238,14 +15238,14 @@
     "presion_med": 1023.8,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 0,
+    "rad_solar_max": 7,
     "et_mm": 0.15,
     "viento_med": 4.3,
     "rafaga_max": 14.5,
     "hora_rafaga": "02:30",
     "dir_dom": "WSW",
     "grados_calor": 0.0,
-    "grados_frio": 0.9,
-    "registros": 28
+    "grados_frio": 1.0,
+    "registros": 29
   }
 ]

@@ -15204,12 +15204,12 @@
   },
   {
     "fecha": "2026-12-27",
-    "temp_media": 23.7,
+    "temp_media": 23.6,
     "temp_max": 29.0,
     "hora_max": "17:00",
     "temp_min": 19.0,
     "hora_min": "04:15",
-    "hum_media": 63.6,
+    "hum_media": 63.8,
     "hum_max": 83.5,
     "hum_min": 34,
     "presion_med": 1026.7,
@@ -15223,6 +15223,6 @@
     "dir_dom": "SW",
     "grados_calor": 0.0,
     "grados_frio": 5.1,
-    "registros": 91
+    "registros": 92
   }
 ]

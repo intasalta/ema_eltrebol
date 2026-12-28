@@ -15227,12 +15227,12 @@
   },
   {
     "fecha": "2026-12-28",
-    "temp_media": 24.5,
-    "temp_max": 31.3,
-    "hora_max": "15:15",
+    "temp_media": 24.6,
+    "temp_max": 31.4,
+    "hora_max": "15:30",
     "temp_min": 20.8,
     "hora_min": "05:45",
-    "hum_media": 63.1,
+    "hum_media": 62.8,
     "hum_max": 79.9,
     "hum_min": 37.8,
     "presion_med": 1023.0,
@@ -15245,7 +15245,7 @@
     "hora_rafaga": "12:30",
     "dir_dom": "WNW",
     "grados_calor": 0.0,
-    "grados_frio": 4.1,
-    "registros": 63
+    "grados_frio": 4.2,
+    "registros": 64
   }
 ]

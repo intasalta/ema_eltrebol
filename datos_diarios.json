@@ -15232,7 +15232,7 @@
     "hora_max": "17:15",
     "temp_min": 20.8,
     "hora_min": "05:45",
-    "hum_media": 58.6,
+    "hum_media": 58.7,
     "hum_max": 79.9,
     "hum_min": 37.8,
     "presion_med": 1021.3,
@@ -15245,7 +15245,7 @@
     "hora_rafaga": "16:30",
     "dir_dom": "NNE",
     "grados_calor": 0.0,
-    "grados_frio": 7.5,
-    "registros": 90
+    "grados_frio": 7.6,
+    "registros": 91
   }
 ]

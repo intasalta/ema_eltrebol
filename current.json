@@ -33,13 +33,13 @@
   "sunset": "20:10",
   "low_outside_temp": 20.9,
   "low_outside_temp_time": "04:30",
-  "hi_outside_temp": 23.0,
-  "hi_outside_temp_time": "00:15",
+  "hi_outside_temp": 23.4,
+  "hi_outside_temp_time": "00:00",
   "low_monthly_outside_temp": 15.3,
   "hi_monthly_outside_temp": 43.4,
   "low_yearly_outside_temp": 0.6,
   "hi_yearly_outside_temp": 43.4,
-  "low_humidity": 81.0,
+  "low_humidity": 78.0,
   "low_hum_time": "00:00",
   "hi_humidity": 89.0,
   "hi_hum_time": "03:45",
@@ -56,5 +56,5 @@
   "hi_wind_speed": 11.3,
   "hi_monthly_wind_speed": 69.2,
   "hi_yearly_wind_speed": 85.3,
-  "generated_at": "2026-12-31 04:46:03"
+  "generated_at": "2026-12-31 04:47:11"
 }

@@ -15301,20 +15301,20 @@
     "hora_max": "00:00",
     "temp_min": 20.0,
     "hora_min": "09:00",
-    "hum_media": 84.9,
+    "hum_media": 84.7,
     "hum_max": 89.5,
-    "hum_min": 78.5,
+    "hum_min": 77.5,
     "presion_med": 1031.1,
     "lluvia_mm": 0.2,
     "lluvia_max_intensidad": 0.2,
-    "rad_solar_max": 371,
+    "rad_solar_max": 487,
     "et_mm": 0.13,
-    "viento_med": 4.9,
+    "viento_med": 5.0,
     "rafaga_max": 17.7,
     "hora_rafaga": "06:00",
     "dir_dom": "SSW",
     "grados_calor": 0.0,
     "grados_frio": 1.4,
-    "registros": 44
+    "registros": 45
   }
 ]

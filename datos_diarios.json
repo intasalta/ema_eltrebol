@@ -15301,13 +15301,13 @@
     "hora_max": "00:00",
     "temp_min": 20.0,
     "hora_min": "09:00",
-    "hum_media": 84.0,
+    "hum_media": 83.8,
     "hum_max": 89.5,
-    "hum_min": 75.2,
-    "presion_med": 1031.2,
+    "hum_min": 74.4,
+    "presion_med": 1031.3,
     "lluvia_mm": 0.2,
     "lluvia_max_intensidad": 0.2,
-    "rad_solar_max": 680,
+    "rad_solar_max": 844,
     "et_mm": 0.69,
     "viento_med": 5.4,
     "rafaga_max": 19.3,
@@ -15315,6 +15315,6 @@
     "dir_dom": "SSW",
     "grados_calor": 0.0,
     "grados_frio": 1.6,
-    "registros": 50
+    "registros": 51
   }
 ]

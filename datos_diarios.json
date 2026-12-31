@@ -15281,17 +15281,17 @@
     "hum_media": 74.9,
     "hum_max": 91.5,
     "hum_min": 52.4,
-    "presion_med": 1017.9,
+    "presion_med": 1018.1,
     "lluvia_mm": 0.4,
     "lluvia_max_intensidad": 0.2,
     "rad_solar_max": 1213,
     "et_mm": 3.63,
-    "viento_med": 10.3,
+    "viento_med": 10.2,
     "rafaga_max": 59.5,
     "hora_rafaga": "12:45",
     "dir_dom": "SSW",
     "grados_calor": 0.0,
-    "grados_frio": 7.3,
-    "registros": 87
+    "grados_frio": 7.4,
+    "registros": 88
   }
 ]

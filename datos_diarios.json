@@ -15301,10 +15301,10 @@
     "hora_max": "18:15",
     "temp_min": 20.0,
     "hora_min": "09:00",
-    "hum_media": 73.2,
+    "hum_media": 73.3,
     "hum_max": 89.5,
     "hum_min": 45.4,
-    "presion_med": 1029.5,
+    "presion_med": 1029.4,
     "lluvia_mm": 0.2,
     "lluvia_max_intensidad": 0.2,
     "rad_solar_max": 1206,
@@ -15314,7 +15314,7 @@
     "hora_rafaga": "16:15",
     "dir_dom": "SW",
     "grados_calor": 0.0,
-    "grados_frio": 5.2,
-    "registros": 90
+    "grados_frio": 5.3,
+    "registros": 91
   }
 ]

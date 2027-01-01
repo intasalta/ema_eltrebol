@@ -15301,7 +15301,7 @@
     "hora_max": "18:15",
     "temp_min": 20.0,
     "hora_min": "09:00",
-    "hum_media": 73.3,
+    "hum_media": 73.4,
     "hum_max": 89.5,
     "hum_min": 45.4,
     "presion_med": 1029.4,
@@ -15315,6 +15315,6 @@
     "dir_dom": "SW",
     "grados_calor": 0.0,
     "grados_frio": 5.3,
-    "registros": 91
+    "registros": 92
   }
 ]

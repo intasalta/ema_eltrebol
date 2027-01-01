@@ -15327,17 +15327,17 @@
     "hum_media": 81.5,
     "hum_max": 89.6,
     "hum_min": 69.6,
-    "presion_med": 1027.3,
+    "presion_med": 1027.4,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 464,
-    "et_mm": 0.13,
-    "viento_med": 6.5,
-    "rafaga_max": 22.5,
-    "hora_rafaga": "04:00",
+    "et_mm": 0.3,
+    "viento_med": 6.7,
+    "rafaga_max": 25.7,
+    "hora_rafaga": "09:00",
     "dir_dom": "NE",
     "grados_calor": 0.0,
-    "grados_frio": 1.7,
-    "registros": 37
+    "grados_frio": 1.8,
+    "registros": 38
   }
 ]

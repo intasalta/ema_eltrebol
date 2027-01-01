@@ -15332,12 +15332,12 @@
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 109,
     "et_mm": 0.05,
-    "viento_med": 6.1,
+    "viento_med": 6.0,
     "rafaga_max": 22.5,
     "hora_rafaga": "04:00",
     "dir_dom": "NE",
     "grados_calor": 0.0,
     "grados_frio": 1.5,
-    "registros": 32
+    "registros": 33
   }
 ]

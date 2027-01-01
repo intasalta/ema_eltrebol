@@ -15296,15 +15296,15 @@
   },
   {
     "fecha": "2026-12-31",
-    "temp_media": 23.8,
+    "temp_media": 23.7,
     "temp_max": 29.7,
     "hora_max": "18:15",
     "temp_min": 20.0,
     "hora_min": "09:00",
-    "hum_media": 73.6,
+    "hum_media": 73.7,
     "hum_max": 89.5,
     "hum_min": 45.4,
-    "presion_med": 1029.4,
+    "presion_med": 1029.3,
     "lluvia_mm": 0.2,
     "lluvia_max_intensidad": 0.2,
     "rad_solar_max": 1206,
@@ -15315,6 +15315,6 @@
     "dir_dom": "SW",
     "grados_calor": 0.0,
     "grados_frio": 5.4,
-    "registros": 94
+    "registros": 95
   }
 ]

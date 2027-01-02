@@ -15342,12 +15342,12 @@
   },
   {
     "fecha": "2027-01-02",
-    "temp_media": 25.7,
+    "temp_media": 25.6,
     "temp_max": 26.4,
     "hora_max": "01:30",
-    "temp_min": 24.8,
-    "hora_min": "05:00",
-    "hum_media": 70.1,
+    "temp_min": 24.7,
+    "hora_min": "05:15",
+    "hum_media": 70.3,
     "hum_max": 77.1,
     "hum_min": 64.2,
     "presion_med": 1026.7,
@@ -15361,6 +15361,6 @@
     "dir_dom": "ENE",
     "grados_calor": 0.0,
     "grados_frio": 1.8,
-    "registros": 22
+    "registros": 23
   }
 ]

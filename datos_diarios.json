@@ -15319,7 +15319,7 @@
   },
   {
     "fecha": "2027-01-01",
-    "temp_media": 26.4,
+    "temp_media": 26.5,
     "temp_max": 32.6,
     "hora_max": "16:30",
     "temp_min": 21.7,
@@ -15331,13 +15331,13 @@
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 1183,
-    "et_mm": 4.72,
-    "viento_med": 8.3,
+    "et_mm": 4.78,
+    "viento_med": 8.2,
     "rafaga_max": 30.6,
     "hora_rafaga": "11:15",
     "dir_dom": "NE",
     "grados_calor": 0.0,
     "grados_frio": 7.3,
-    "registros": 85
+    "registros": 86
   }
 ]

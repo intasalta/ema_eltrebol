@@ -15353,14 +15353,14 @@
     "presion_med": 1026.7,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 225,
-    "et_mm": 0.28,
-    "viento_med": 4.5,
+    "rad_solar_max": 345,
+    "et_mm": 0.43,
+    "viento_med": 4.6,
     "rafaga_max": 16.1,
     "hora_rafaga": "02:00",
     "dir_dom": "NE",
     "grados_calor": 0.0,
-    "grados_frio": 2.7,
-    "registros": 37
+    "grados_frio": 2.8,
+    "registros": 38
   }
 ]

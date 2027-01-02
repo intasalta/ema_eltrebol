@@ -1,7 +1,7 @@
 {
-  "ts": 1798852533,
+  "ts": 1798853433,
   "station_date": "01/01/2027",
-  "station_time": "22:15",
+  "station_time": "22:30",
   "is_wlip": false,
   "temp_out": 26.3,
   "hum_out": 72.0,
@@ -11,13 +11,13 @@
   "thw_index": 28.0,
   "thsw_index": 26.9,
   "temp_in": 29.9,
-  "hum_in": 53.0,
-  "wind_speed": 8.0,
-  "wind_speed_10m": 8.1,
+  "hum_in": 54.0,
+  "wind_speed": 4.8,
+  "wind_speed_10m": 7.3,
   "wind_gust_10m": 12.9,
-  "wind_deg": 247,
+  "wind_deg": 248,
   "wind_dir": "WSW",
-  "bar": 1025.5,
+  "bar": 1025.7,
   "bar_trend": "Subiendo lentamente",
   "rain_day": 0.0,
   "rain_rate": 0.0,
@@ -56,5 +56,5 @@
   "hi_wind_speed": 30.6,
   "hi_monthly_wind_speed": 30.6,
   "hi_yearly_wind_speed": 30.6,
-  "generated_at": "2027-01-01 22:16:03"
+  "generated_at": "2027-01-01 22:31:36"
 }
